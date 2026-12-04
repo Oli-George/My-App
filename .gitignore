@@ -48,4 +48,5 @@ expo.env.d.ts
 # Idea
 .idea/
 
+
 .env.example
