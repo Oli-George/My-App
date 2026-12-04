@@ -8,7 +8,7 @@ import { ThemedView } from '@/components/ThemedView';
 export default function NotFoundScreen() {
   return (
     <>
-      <Stack.Screen options={{ title: 'Oops!' }} />
+      <Stack.Screen options={{ title: 'Oops! No screen found. Check again.' }} />
       <ThemedView style={styles.container}>
         <ThemedText type="title">This screen does not exist yet.I&apos()ll have to create itand implement it as I want.</ThemedText>
         <Link href="/" style={styles.link}>
